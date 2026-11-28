@@ -6,16 +6,16 @@
       "name": "Splittery",
       "category": "Alltags-App",
       "status": "Geschlossener Test",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "icon": "assets/icon-splittery.png",
-      "summary": "Kassenbons per Kamera scannen oder als PDF-eBon (REWE, ALDI, dm u. v. m.) importieren, Artikel mit 1 Tippen zwischen 2+ Personen aufteilen und den offenen Betrag direkt als PayPal.Me-Link oder QR-Code senden – 100 % offline.",
+      "summary": "Kassenbons per Kamera scannen oder als PDF-eBon (REWE, ALDI, dm u. v. m.) importieren, Artikel mit 1 Tippen in gespeicherten Gruppen aufteilen und den offenen Betrag per PayPal.Me-App-Link oder SEPA-GiroCode senden – 100 % offline.",
       "highlights": [
         "Offline & ohne Werbung",
         "Papier-Scan & PDF-eBon-Import",
-        "1-Tap-Aufteilung (2+ Personen)",
-        "PayPal.Me-Link, QR-Code & Verlauf"
+        "Gespeicherte Gruppen & Prozent-Rabatt",
+        "PayPal-App-Link & SEPA-GiroCode"
       ],
-      "whatsNew": "v1.0.0: Erstveröffentlichung mit integriertem Dokumentenscanner, PDF-eBon-Erkennung (REWE, ALDI, dm), Summen-Wächter, Mehr-Personen-Split, lokalem Verlauf und PayPal.Me-Link/QR-Code.",
+      "whatsNew": "v1.1.0: Gespeicherte Gruppen (inkl. 1-Tap-Wechsel am Beleg), PayPal-App-Direktlink mit vorausgefülltem Betrag, SEPA-GiroCode (QR & teilbare Zahlungskarte für ING & Co.), Prozent-Rabatt (fair auf alle Artikel oder als Position) sowie deutlich verbesserte Erkennung mehrzeiliger Rechnungen (z. B. dm.de).",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.splittery",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.splittery"
     },
