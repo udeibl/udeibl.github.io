@@ -6,7 +6,7 @@
       "name": "Splittery",
       "category": "Alltags-App",
       "status": "Geschlossener Test",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "icon": "assets/icon-splittery.png",
       "summary": "Kassenbons per Kamera scannen oder als PDF-Beleg bzw. Foto importieren, Artikel mit 1 Tippen in gespeicherten Gruppen aufteilen und den offenen Betrag per PayPal.Me-App-Link oder SEPA-GiroCode anfordern oder direkt senden – 100 % offline.",
       "highlights": [
@@ -15,7 +15,7 @@
         "Gespeicherte Gruppen & Prozent-Rabatt",
         "PayPal-Anfordern & Direkt-Senden + GiroCode"
       ],
-      "whatsNew": "v1.2.0: „Ich selbst“-Profil, Zahlungsdaten (PayPal.Me & IBAN) auch für andere Personen speicherbar, automatisches Umschalten zwischen Anfordern (wenn du bezahlt hast) & Direkt-Senden in der PayPal-App (wenn jemand anderes bezahlt hat) sowie eine kurze PayPal.Me-Anleitung.",
+      "whatsNew": "v1.2.1: „Ich selbst“-Profil, Zahlungsdaten auch für andere Personen, automatisches Anfordern & Direkt-Senden, PayPal.Me-Anleitung, optimiertes Button-Layout ohne abgeschnittene Texte sowie aufgeräumte Nutzung auch ganz ohne hinterlegte Zahlungsdaten.",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.splittery",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.splittery"
     },
