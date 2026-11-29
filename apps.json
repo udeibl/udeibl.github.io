@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "apps": [
     {
       "id": "de.udeibl.splittery",
@@ -21,19 +21,19 @@
     },
     {
       "id": "de.udeibl.emberfall",
-      "name": "Emberfall",
+      "name": "Awoken Eyes",
       "category": "Dark-Fantasy Spiel",
       "status": "Geschlossener Test",
-      "version": "1.0.2",
-      "icon": "assets/icon-emberfall.png",
-      "summary": "Düsteres Action-Survival-Roguelite: Dein schwebender Glutgeist ist dein einziges Licht in der Dunkelheit. Mit 6-Schritte-Tutorial, 4 Helden, 3 Welten & Bossen – komplett offline spielbar.",
+      "version": "1.1.0",
+      "icon": "assets/icon-awoken-eyes.png",
+      "summary": "Düsteres Action-Survival-Roguelite (ehem. Emberfall): Im Dunkeln siehst du nur leuchtende Augen – im Lichtschein enthüllen die Kreaturen ihre wahre Gestalt. 4 Helden, 3 Welten, Bosse & Endlos-Modus – 100 % offline.",
       "highlights": [
         "Offline & ohne Werbung",
-        "Interaktives Tutorial",
+        "Licht-vs.-Dunkelheit-Mechanik",
         "4 Helden · 9 Waffen · 3 Bosse",
         "Optimiert für Foldables & 120 Hz"
       ],
-      "whatsNew": "v1.0.2: Geupgradetes Himmelsfeuer (Meteore) verteilt sich jetzt über mehr Fläche, neue Boss- & Elite-Lebensanzeigen inkl. LP/Prozent und übersichtliche 2-Schritt-Auswahl (erst Held, dann Welt).",
+      "whatsNew": "v1.1.0: Großes Rebranding zu „Awoken Eyes“ mit neuem Icon! Gegner zeigen im Lichtkegel jetzt ihre wahre Fantasy-Gestalt (im Dunkeln weiterhin nur glühende Augen), Crash-Fix ab Stufe 46+ inkl. Endlos-Bonus „Ewige Glut“ (+4 % Schaden) und deutlich optimierte Lategame-Performance.",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.emberfall",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.emberfall"
     },
