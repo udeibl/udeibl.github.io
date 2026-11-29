@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Deibl IT – Rundmail für Gmail kopieren</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <style>
+    body {
+      margin: 0;
+      padding: 20px 12px 48px;
+      background: #0b0d12;
+      color: #eceef2;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .toolbar {
+      max-width: 600px;
+      margin: 0 auto 20px;
+      background: #141824;
+      border: 1px solid rgba(255, 74, 64, 0.35);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .toolbar-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .toolbar-sub {
+      font-size: 13px;
+      color: #a9b2c3;
+      line-height: 1.5;
+    }
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .copy-btn {
+      background: #e02e26;
+      color: #fff;
+      border: 0;
+      border-radius: 9px;
+      padding: 11px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: #ff4a40; }
+    .copy-btn.secondary {
+      background: #1f2636;
+      border: 1px solid #343e54;
+      font-weight: 600;
+    }
+    .copy-btn.secondary:hover { background: #293247; }
+    .status {
+      font-size: 13px;
+      color: #4ade80;
+      font-weight: 600;
+    }
+    #email-root {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div class="toolbar-title">Gmail-Helfer · Fertige HTML-Rundmail</div>
+    <div class="toolbar-sub">
+      Klicke auf den roten Button und drücke dann in deinem leeren Gmail-Nachrichtenfeld <strong>Strg + V</strong>. Du siehst das fertige dunkle Design <strong>sofort</strong> im Gmail-Fenster (kein Code!). Schick sie dir zum Prüfen gern erst einmal selbst.
+    </div>
+    <div class="toolbar-actions">
+      <button id="btn-copy-mail" class="copy-btn" type="button">Fertiges Design für Gmail kopieren</button>
+      <button id="btn-copy-subject" class="copy-btn secondary" type="button">Betreff kopieren</button>
+      <span id="copy-status" class="status"></span>
+    </div>
+  </div>
+
+  <!-- Ab hier beginnt die eigentliche E-Mail -->
+  <div id="email-root">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#050609" style="background-color:#050609;width:100%;margin:0;padding:24px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#eceef2;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#0b0e14" style="width:100%;max-width:600px;background-color:#0b0e14;border:1px solid #26161a;border-radius:16px;overflow:hidden;">
+
+            <!-- Top Accent Bar -->
+            <tr>
+              <td height="3" bgcolor="#e02e26" style="background-color:#e02e26;height:3px;line-height:3px;font-size:0;">&nbsp;</td>
+            </tr>
+
+            <!-- Header -->
+            <tr>
+              <td style="padding:26px 28px 18px 28px;border-bottom:1px solid #1a1f2b;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td width="48" valign="middle" style="width:48px;">
+                      <img src="https://deibl.de/assets/ud-logo.png" alt="Deibl IT" width="40" height="40" style="display:block;width:40px;height:40px;border-radius:10px;border:1px solid #2d1b1e;">
+                    </td>
+                    <td valign="middle" style="padding-left:12px;">
+                      <div style="font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#ff4a40;margin-bottom:2px;">
+                        DEIBL IT · TESTER-UPDATE
+                      </div>
+                      <div style="font-size:18px;font-weight:700;color:#ffffff;letter-spacing:-0.2px;">
+                        Neue App &amp; große Updates
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Intro -->
+            <tr>
+              <td style="padding:24px 28px 10px 28px;">
+                <p style="margin:0 0 12px 0;font-size:16px;line-height:1.55;font-weight:600;color:#ffffff;">
+                  Lieber Tester,
+                </p>
+                <p style="margin:0;font-size:14.5px;line-height:1.6;color:#b8c0ce;">
+                  vielen Dank für deine Unterstützung in meiner geschlossenen Google-Play-Testerrunde! Es gibt gleich mehrere spannende Neuigkeiten: Eine komplett neue Alltags-App ist am Start – und die bisherigen Apps haben jeweils große Upgrades (inkl. neuer Namen) bekommen.
+                </p>
+              </td>
+            </tr>
+
+            <!-- Section Label: NEW APP -->
+            <tr>
+              <td style="padding:20px 28px 10px 28px;">
+                <div style="font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#ff4a40;">
+                  Neu im geschlossenen Test
+                </div>
+              </td>
+            </tr>
+
+            <!-- Card 1: Splittery -->
+            <tr>
+              <td style="padding:0 28px 18px 28px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#111520" style="background-color:#111520;border:1px solid #592023;border-radius:14px;">
+                  <tr>
+                    <td style="padding:20px;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="56" valign="top" style="width:56px;">
+                            <img src="https://deibl.de/assets/icon-splittery.png" alt="Splittery Icon" width="52" height="52" style="display:block;width:52px;height:52px;border-radius:12px;">
+                          </td>
+                          <td valign="top" style="padding-left:14px;">
+                            <div style="font-size:17px;font-weight:700;color:#ffffff;margin-bottom:3px;">
+                              Splittery <span style="font-size:12px;font-weight:600;color:#ff6b63;background-color:#261316;padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:4px;">NEU · v1.1.1</span>
+                            </div>
+                            <div style="font-size:13px;color:#9aa3b2;">
+                              Kassenbons &amp; Rechnungen blitzschnell fair aufteilen
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <p style="margin:14px 0 12px 0;font-size:14px;line-height:1.58;color:#d0d6e0;">
+                        Ob Restaurant, Supermarkt oder Ausflug mit Freunden: Mit <strong style="color:#ffffff;">Splittery</strong> fotografierst du einen Kassenbon einfach ab oder importierst einen PDF-Beleg bzw. ein Foto. Die App erkennt die einzelnen Positionen automatisch – und du teilst jeden Artikel mit nur einem Tippen auf deine Mitstreiter auf.
+                      </p>
+
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:16px;">
+                        <tr>
+                          <td style="font-size:13.5px;line-height:1.65;color:#b8c0ce;">
+                            <span style="color:#ff4a40;font-weight:700;">•</span> <strong style="color:#eceef2;">Papier-Scan &amp; PDF-Import:</strong> Inkl. verbesserter Mehrzeilen-Erkennung &amp; Prozent-Rabatten<br>
+                            <span style="color:#ff4a40;font-weight:700;">•</span> <strong style="color:#eceef2;">Gespeicherte Gruppen:</strong> Freunde/Familie einmal anlegen, direkt am Beleg wechseln<br>
+                            <span style="color:#ff4a40;font-weight:700;">•</span> <strong style="color:#eceef2;">Direkt abrechnen:</strong> Offenen Betrag per <strong style="color:#eceef2;">PayPal.Me-App-Link</strong> oder <strong style="color:#eceef2;">SEPA-GiroCode</strong> teilen<br>
+                            <span style="color:#ff4a40;font-weight:700;">•</span> <strong style="color:#eceef2;">100 % offline &amp; werbefrei:</strong> Keine Cloud, kein Konto, volle Privatsphäre
+                          </td>
+                        </tr>
+                      </table>
+
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td bgcolor="#e02e26" style="background-color:#e02e26;border-radius:9px;">
+                            <a href="https://play.google.com/store/apps/details?id=de.udeibl.splittery" target="_blank" style="display:inline-block;padding:10px 18px;font-size:13.5px;font-weight:700;color:#ffffff;text-decoration:none;">
+                              Splittery im Play Store laden →
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Section Label: UPDATES -->
+            <tr>
+              <td style="padding:8px 28px 10px 28px;">
+                <div style="font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#9aa3b2;">
+                  Große Updates bei bestehenden Apps
+                </div>
+              </td>
+            </tr>
+
+            <!-- Card 2: Awoken Eyes -->
+            <tr>
+              <td style="padding:0 28px 14px 28px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#10131c" style="background-color:#10131c;border:1px solid #222836;border-radius:14px;">
+                  <tr>
+                    <td style="padding:18px 20px;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="52" valign="top" style="width:52px;">
+                            <img src="https://deibl.de/assets/icon-awoken-eyes.png" alt="Awoken Eyes Icon" width="48" height="48" style="display:block;width:48px;height:48px;border-radius:11px;">
+                          </td>
+                          <td valign="top" style="padding-left:14px;">
+                            <div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:2px;">
+                              Awoken Eyes <span style="font-size:12px;font-weight:600;color:#9aa3b2;">(ehem. Emberfall) · v1.1.0</span>
+                            </div>
+                            <div style="font-size:13px;color:#9aa3b2;">
+                              Dark-Fantasy Action-Survival-Roguelite
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <p style="margin:12px 0 14px 0;font-size:13.5px;line-height:1.58;color:#c2c9d6;">
+                        Neuer Name, neues Icon und eine komplett überarbeitete Licht-vs.-Dunkelheit-Mechanik: Im Dunkeln siehst du weiterhin nur glühende Augen – doch sobald sie in deinen Lichtkegel treten, enthüllen die Kreaturen ihre wahre Fantasy-Gestalt. Außerdem enthalten: Crash-Fix ab Stufe 46+, der Endlos-Bonus <strong style="color:#ffffff;">„Ewige Glut“</strong> (+4 % Schaden) und deutlich flüssigere Lategame-Performance.
+                      </p>
+
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td bgcolor="#1c2230" style="background-color:#1c2230;border:1px solid #30394d;border-radius:8px;">
+                            <a href="https://play.google.com/store/apps/details?id=de.udeibl.emberfall" target="_blank" style="display:inline-block;padding:8px 15px;font-size:13px;font-weight:600;color:#ffffff;text-decoration:none;">
+                              Awoken Eyes im Play Store öffnen →
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Card 3: SmartAOD -->
+            <tr>
+              <td style="padding:0 28px 22px 28px;">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#10131c" style="background-color:#10131c;border:1px solid #222836;border-radius:14px;">
+                  <tr>
+                    <td style="padding:18px 20px;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td width="52" valign="top" style="width:52px;">
+                            <img src="https://deibl.de/assets/icon-smartaod.png" alt="SmartAOD Icon" width="48" height="48" style="display:block;width:48px;height:48px;border-radius:11px;">
+                          </td>
+                          <td valign="top" style="padding-left:14px;">
+                            <div style="font-size:16px;font-weight:700;color:#ffffff;margin-bottom:2px;">
+                              SmartAOD <span style="font-size:12px;font-weight:600;color:#9aa3b2;">(ehem. Nachtsuhr) · v1.7.0</span>
+                            </div>
+                            <div style="font-size:13px;color:#9aa3b2;">
+                              Augenschonendes AMOLED Always-On Display
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <p style="margin:12px 0 14px 0;font-size:13.5px;line-height:1.58;color:#c2c9d6;">
+                        Aus <em>Nachtsuhr</em> wurde <strong style="color:#ffffff;">SmartAOD</strong> – mit neuem, minimalistischem App-Icon, einem smarten Berechtigungs-Onboarding direkt ganz oben und flexiblen Auslösern (Laden, Zeitfenster und Schlafenszeit-Modus). Dazu gibt es jetzt WearOS-Wecker-Erkennung sowie automatischen Wecker-Rückzug mit sauberer Snooze-Rückkehr.
+                      </p>
+
+                      <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td bgcolor="#1c2230" style="background-color:#1c2230;border:1px solid #30394d;border-radius:8px;">
+                            <a href="https://play.google.com/store/apps/details?id=de.udeibl.nachtsuhr" target="_blank" style="display:inline-block;padding:8px 15px;font-size:13px;font-weight:600;color:#ffffff;text-decoration:none;">
+                              SmartAOD im Play Store öffnen →
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Footer Note & Sign-off -->
+            <tr>
+              <td bgcolor="#080a0f" style="padding:18px 28px 26px 28px;border-top:1px solid #1a1f2b;background-color:#080a0f;">
+                <p style="margin:0 0 10px 0;font-size:13px;line-height:1.6;color:#9aa3b2;">
+                  Alle Apps &amp; Infos findest du jederzeit gesammelt unter <a href="https://deibl.de?t=1" target="_blank" style="color:#ff5a50;text-decoration:underline;font-weight:600;">deibl.de</a>. Falls dir beim Testen etwas auffällt oder du Wünsche hast, antworte mir einfach direkt auf diese Mail (oder per WhatsApp).
+                </p>
+                <p style="margin:14px 0 0 0;font-size:14px;line-height:1.55;color:#eceef2;font-weight:600;">
+                  Viele Grüße<br>
+                  U.D.
+                </p>
+              </td>
+            </tr>
+
+          </table>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <script>
+    const root = document.getElementById('email-root');
+    const statusEl = document.getElementById('copy-status');
+    const subjectText = 'Deibl IT Tester-Update: Neue App „Splittery“ & große Upgrades für Awoken Eyes & SmartAOD';
+
+    document.getElementById('btn-copy-mail').addEventListener('click', async () => {
+      const html = root.innerHTML;
+      const plain = root.innerText;
+      try {
+        if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+          await navigator.clipboard.write([
+            new ClipboardItem({
+              'text/html': new Blob([html], { type: 'text/html' }),
+              'text/plain': new Blob([plain], { type: 'text/plain' })
+            })
+          ]);
+          statusEl.textContent = '✓ Fertiges Design kopiert! Jetzt in Gmail mit Strg+V einfügen.';
+          return;
+        }
+      } catch (e) {}
+
+      // Fallback: visuell markieren & kopieren
+      const range = document.createRange();
+      range.selectNodeContents(root);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      document.execCommand('copy');
+      sel.removeAllRanges();
+      statusEl.textContent = '✓ Fertiges Design kopiert! Jetzt in Gmail mit Strg+V einfügen.';
+    });
+
+    document.getElementById('btn-copy-subject').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(subjectText);
+        statusEl.textContent = '✓ Betreff kopiert!';
+      } catch (e) {
+        statusEl.textContent = subjectText;
+      }
+    });
+  </script>
+</body>
+</html>
