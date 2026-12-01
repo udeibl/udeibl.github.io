@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "apps": [
     {
       "id": "de.udeibl.splittery",
       "name": "Splittery",
       "category": "Alltags-App",
       "status": "Geschlossener Test",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "icon": "assets/icon-splittery.png",
       "summary": "Kassenbons per Kamera scannen oder als PDF-Beleg bzw. Foto importieren, Artikel mit 1 Tippen in gespeicherten Gruppen aufteilen und den offenen Betrag per PayPal.Me-App-Link oder SEPA-GiroCode anfordern oder direkt senden – 100 % offline.",
       "highlights": [
@@ -15,7 +15,7 @@
         "Gespeicherte Gruppen & Einzelposten-Split",
         "PayPal-Anfordern & Direkt-Senden + GiroCode"
       ],
-      "whatsNew": "v1.3.0: Deutlich schlauere Foto- & Papierbon-Erkennung (REWE-Thermodruck, EXIF-Ausrichtung, Streifen-Tiling für lange Bons, Neigungskorrektur & Dual-Pass-Kontrastverstärkung), konsequente Einzelauflistung bei Mehrfachmengen & Pfand (z. B. 3× Artikel = 3 Einzelposten), zuverlässige Erkennung von Minus-Abzügen/Leergut sowie kritischer Fix für PayPal.Me-Links mit Komma (z. B. /1,99 statt /1.99).",
+      "whatsNew": "v1.3.1: PayPal.Me-Links & QR-Codes funktionieren jetzt auch zuverlässig für iPhone/iOS-Kontakte! Pro Person lässt sich das Gerät (Android mit Komma 1,99 vs. iPhone/iOS mit Punkt 1.99) dauerhaft speichern und direkt in der Abrechnung oder im QR-Code-Dialog mit einem Tipp umschalten.",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.splittery",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.splittery"
     },
