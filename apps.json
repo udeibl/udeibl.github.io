@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "apps": [
+    {
+      "id": "de.udeibl.dartsbydeibl",
+      "name": "Darts by Deibl",
+      "category": "Sport & Freizeit",
+      "status": "Geschlossener Test",
+      "version": "2.1.1",
+      "icon": "assets/icon-dartsbydeibl.png",
+      "summary": "Moderner Darts-Scorer für Smartphone, Foldable & Tablet mit 16 Spielmodi (inkl. Deibl-Cricket & Up & Down), interaktivem Dartboard mit Halte-Lupe, 1-Klick-Tastatur, Checkout-Vorschlägen und Light & Dark Mode – 100 % offline.",
+      "highlights": [
+        "Offline & ohne Werbung",
+        "16 Spielmodi inkl. Deibl-Cricket & Up & Down",
+        "Interaktives Dartboard (Halte-Lupe) & 1-Klick-Tasten",
+        "Light & Dark Mode · Smartphone, Foldable & Tablet"
+      ],
+      "whatsNew": "v2.1.1: Erster Google-Play-Release im neuen Smaragd- & Stahlblau-Design! Mit Light & Dark Mode, 16 Spielmodi (neu: 170, 901, Killer, Halve It, Bob's 27 & Elimination), klar markierten „by Deibl“-Eigenkreationen, sofort sichtbaren Spiel-Optionen und Halte-Lupe auf dem Dartboard.",
+      "optInUrl": "https://play.google.com/apps/testing/de.udeibl.dartsbydeibl",
+      "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.dartsbydeibl"
+    },
     {
       "id": "de.udeibl.splittery",
       "name": "Splittery",
