@@ -6,7 +6,7 @@
       "name": "Darts by Deibl",
       "category": "Sport & Freizeit",
       "status": "Geschlossener Test",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "icon": "assets/icon-dartsbydeibl.png",
       "summary": "Moderner Darts-Scorer für Smartphone, Foldable & Tablet mit 16 Spielmodi (inkl. Deibl-Cricket & Up & Down), interaktivem Dartboard mit Halte-Lupe, 1-Klick-Tastatur, Checkout-Vorschlägen und Light & Dark Mode – 100 % offline.",
       "highlights": [
@@ -15,7 +15,7 @@
         "Interaktives Dartboard (Halte-Lupe) & 1-Klick-Tasten",
         "Light & Dark Mode · Smartphone, Foldable & Tablet"
       ],
-      "whatsNew": "v2.1.1: Erster Google-Play-Release im neuen Smaragd- & Stahlblau-Design! Mit Light & Dark Mode, 16 Spielmodi (neu: 170, 901, Killer, Halve It, Bob's 27 & Elimination), klar markierten „by Deibl“-Eigenkreationen, sofort sichtbaren Spiel-Optionen und Halte-Lupe auf dem Dartboard.",
+      "whatsNew": "v2.1.2: Bugfix & Kontrast-Upgrade fürs Dartboard! Bei Halve It leuchtet in der Double-Runde jetzt unmissverständlich der äußere Double-Ring (+ Bullseye) statt irritierender Kontraste am Triple-Ring. Generell werden zählende Zielfelder in allen Spielmodi (Halve It, Cricket, Around the Clock, Bob's 27, Killer, Shanghai & Double-In) jetzt mit leuchtender Kontur hervorgehoben und nicht zählende Felder deutlich stärker ausgegraut.",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.dartsbydeibl",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.dartsbydeibl"
     },
