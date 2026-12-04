@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "apps": [
     {
       "id": "de.udeibl.dartsbydeibl",
@@ -42,16 +42,16 @@
       "name": "Awoken Eyes",
       "category": "Dark-Fantasy Spiel",
       "status": "Geschlossener Test",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "icon": "assets/icon-awoken-eyes.png",
-      "summary": "Düsteres Action-Survival-Roguelite (ehem. Emberfall): Im Dunkeln siehst du nur leuchtende Augen – im Lichtschein enthüllen die Kreaturen ihre wahre Gestalt. 4 Helden, 3 Welten, Bosse & Endlos-Modus – 100 % offline.",
+      "summary": "Düsteres Action-Survival-Roguelite: Im Dunkeln siehst du nur leuchtende Augen – im Lichtschein enthüllen die Kreaturen ihre wahre Gestalt. 4 Helden mit Spezialisierungen, 13 Waffen, Multi-Tier-Bosse & echter Resume-Modus – 100 % offline.",
       "highlights": [
         "Offline & ohne Werbung",
-        "Licht-vs.-Dunkelheit-Mechanik",
-        "4 Helden · 9 Waffen · 3 Bosse",
-        "Optimiert für Foldables & 120 Hz"
+        "4 Helden · Spezialisierungen & Zufall",
+        "5+5 Slots · Cooldown-Ringe & 9 Bosse",
+        "Echter Resume-Modus & 120-Hz-Foldables"
       ],
-      "whatsNew": "v1.1.0: Großes Rebranding zu „Awoken Eyes“ mit neuem Icon! Gegner zeigen im Lichtkegel jetzt ihre wahre Fantasy-Gestalt (im Dunkeln weiterhin nur glühende Augen), Crash-Fix ab Stufe 46+ inkl. Endlos-Bonus „Ewige Glut“ (+4 % Schaden) und deutlich optimierte Lategame-Performance.",
+      "whatsNew": "v1.2.0: Großes Gameplay-Update! Neue kreisförmige Cooldown-Ringe um Waffen & Klassenfähigkeiten im HUD, festes 5+5-Slot-System (inkl. sichtbarer leerer Slots), einzigartige Klassenfähigkeiten, Spezialisierungen (z. B. Scharfschütze, Schnellfeuer) sowie Zufalls-Modus, 6 neue Mini-Bosse vor den großen Welt-Bossen und ein echter Resume-Modus zum nahtlosen Weiterspielen nach App-Schließen.",
       "optInUrl": "https://play.google.com/apps/testing/de.udeibl.emberfall",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.udeibl.emberfall"
     },
