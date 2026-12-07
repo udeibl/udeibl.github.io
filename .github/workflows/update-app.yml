@@ -1,0 +1,84 @@
+name: Update apps.json on Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      app_id:
+        description: "Android package id (e.g. de.udeibl.splittery)"
+        required: true
+        type: string
+      version:
+        description: "New app version (e.g. 1.3.2)"
+        required: true
+        type: string
+      whats_new:
+        description: "Short German changelog entry for deibl.de"
+        required: true
+        type: string
+  repository_dispatch:
+    types: [app-released]
+
+permissions:
+  contents: write
+
+jobs:
+  update-apps-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update apps.json
+        env:
+          APP_ID: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.app_id || inputs.app_id }}
+          APP_VERSION: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.version || inputs.version }}
+          WHATS_NEW: ${{ github.event_name == 'repository_dispatch' && github.event.client_payload.whats_new || inputs.whats_new }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import sys
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          app_id = os.environ["APP_ID"].strip()
+          version = os.environ["APP_VERSION"].strip()
+          whats_new = os.environ["WHATS_NEW"].strip()
+
+          if not app_id or not version or not whats_new:
+              print("ERROR: app_id, version, and whats_new must all be non-empty.", file=sys.stderr)
+              sys.exit(1)
+
+          path = Path("apps.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          data["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+          matched = False
+          for app in data.get("apps", []):
+              if app.get("id") == app_id:
+                  app["version"] = version
+                  app["whatsNew"] = whats_new
+                  matched = True
+                  break
+
+          if not matched:
+              print(f"ERROR: Unknown app_id '{app_id}' in apps.json.", file=sys.stderr)
+              sys.exit(1)
+
+          path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Updated {app_id} -> v{version}")
+          PY
+
+      - name: Commit & Push apps.json
+        run: |
+          if git diff --quiet apps.json; then
+            echo "No changes to apps.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          APP_ID="${{ github.event_name == 'repository_dispatch' && github.event.client_payload.app_id || inputs.app_id }}"
+          APP_VERSION="${{ github.event_name == 'repository_dispatch' && github.event.client_payload.version || inputs.version }}"
+          git add apps.json
+          git commit -m "chore: update ${APP_ID} to v${APP_VERSION} on deibl.de"
+          git push
